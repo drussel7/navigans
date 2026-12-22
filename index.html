@@ -528,7 +528,7 @@
 // (redact.py finds the data by the R line below being followed straight
 // away by the forEach line - keep those two lines together, and never
 // write that pattern out in a comment.)
-const BUILD="20261222-222321";
+const BUILD="20261222-222551";
 /* ---- blank pages (13 Dec 2026) ----------------------------------------
    text/blank.json lists, for each issue, the pages whose scan is blank and whose
    text is empty, worked out afresh on every publish by mark-blank.py. Turning
@@ -1413,7 +1413,7 @@ function paint(){
 // The "Save the archive to this device" button was taken off on 23 Oct 2026 (Dave).
 // The service worker stays: it still keeps the pages a visitor has looked at, so
 // they open again without a signal, and always asks the server for the newest build.
-if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=20261222-222321").catch(()=>{});
+if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=20261222-222551").catch(()=>{});
 
 document.getElementById("q").addEventListener("input",e=>{q=e.target.value;loadText();paint()});
 document.getElementById("q").addEventListener("focus",loadText);
